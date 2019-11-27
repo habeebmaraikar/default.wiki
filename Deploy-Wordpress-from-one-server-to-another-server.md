@@ -118,17 +118,4 @@ Refer the below link
 
 In our case the file is below
 - `/etc/apache2/sites-available/wordpress.conf`
-
-It needs to look like the attached file
-[wordpress.conf](uploads/f7ef3735c2d7e341e2441fb2678680d5/wordpress.conf)
-
-
-
-
-
-
-
-
-
-
  
