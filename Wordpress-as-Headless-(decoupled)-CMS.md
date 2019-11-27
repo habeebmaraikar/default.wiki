@@ -65,11 +65,11 @@ Notice that the `wp/v2/` marks the reserved `core endpoints` like posts, pages, 
 - Decoupled JSON Content plugin (make the response faster) https://github.com/infinum/decoupled-json-content
 
 
-### Custom plugin for Multisite REST API : (https://git.tusisobar.com/branded/iagt/issues/7)
+### Custom plugin for Multisite REST API : 
 - Endpoint: `wp/v2/sites/`
 - Example:  http://sitename.com/wp-json/wp/v2/sites/   
 
-### Custom plugin for Polylang REST API: (https://git.tusisobar.com/branded/iagt/issues/8)
+### Custom plugin for Polylang REST API: 
 ###### Reference Link
 - https://nology.de/wordpress-api-v2-with-polylang-and-acf.html
 - https://wordpress.org/support/topic/any-way-to-get-translated-post-through-wp-rest-api/
@@ -83,7 +83,7 @@ Notice that the `wp/v2/` marks the reserved `core endpoints` like posts, pages, 
 - Example 1: http://sitename.com/sg/wp-json/wp/v2/pages?lang=en - english content
 - Example 2: http://sitename.com/sg/wp-json/wp/v2/pages?lang=zh - chinese content
 
-##### Custom plugin to make the same slug for all the languages in Polylang: (https://git.tusisobar.com/branded/iagt/issues/9)
+##### Custom plugin to make the same slug for all the languages in Polylang:
 https://github.com/grappler/polylang-slug
 
 
@@ -99,10 +99,10 @@ https://github.com/grappler/polylang-slug
 
 - http://sitename.com/iagt/sg/wp-json/menus/v1/menus/main-menu-english
 
-Using the above plugin for menu, normally the menu json array won't  give the slugname. So in the application, we can get the slugname from `url`.  eg: `$slug = basename('http://localhost/iagt/sg/en/about-us/');`
+Using the above plugin for menu, normally the menu json array won't  give the slugname. So in the application, we can get the slugname from `url`.  eg: `$slug = basename('http://localhost/projectname/sg/en/about-us/');`
 
 
-### Custom plugin for WP REST API V2 OPTIONS (wp_options) (https://git.tusisobar.com/branded/iagt/issues/10)
+### Custom plugin for WP REST API V2 OPTIONS (wp_options) 
 - Endpoint
     GET `/wp/v2/options/`  -  specified whitelisted options
 
