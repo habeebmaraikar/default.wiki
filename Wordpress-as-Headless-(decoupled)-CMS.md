@@ -22,6 +22,9 @@
 #### List of posts:
 - Endpoint : `/wp/v2/posts/`
 - Example: http://sitename.com/wp-json/wp/v2/posts/
+- Example of multisite http://sitename.com/vn/wp-json/wp/v2/posts/
+`vn` is the vietnam site 
+
 
 #### List of pages:
 - Endpoint : `/wp/v2/pages/`
@@ -63,13 +66,14 @@ Notice that the `wp/v2/` marks the reserved `core endpoints` like posts, pages, 
 - Polylang
 - WPGraphQL WordPress Plugin (https://docs.wpgraphql.com/getting-started/install-and-activate)
 - Decoupled JSON Content plugin (make the response faster) https://github.com/infinum/decoupled-json-content
+- WP Extended Search
 
 
-### Custom plugin for Multisite REST API : 
+### Custom plugin for Multisite REST API : (https://git.tusisobar.com/branded/iagt/issues/7)
 - Endpoint: `wp/v2/sites/`
 - Example:  http://sitename.com/wp-json/wp/v2/sites/   
 
-### Custom plugin for Polylang REST API: 
+### Custom plugin for Polylang REST API: (https://git.tusisobar.com/branded/iagt/issues/8)
 ###### Reference Link
 - https://nology.de/wordpress-api-v2-with-polylang-and-acf.html
 - https://wordpress.org/support/topic/any-way-to-get-translated-post-through-wp-rest-api/
@@ -83,7 +87,7 @@ Notice that the `wp/v2/` marks the reserved `core endpoints` like posts, pages, 
 - Example 1: http://sitename.com/sg/wp-json/wp/v2/pages?lang=en - english content
 - Example 2: http://sitename.com/sg/wp-json/wp/v2/pages?lang=zh - chinese content
 
-##### Custom plugin to make the same slug for all the languages in Polylang:
+##### Custom plugin to make the same slug for all the languages in Polylang: (https://git.tusisobar.com/branded/iagt/issues/9)
 https://github.com/grappler/polylang-slug
 
 
@@ -99,10 +103,10 @@ https://github.com/grappler/polylang-slug
 
 - http://sitename.com/iagt/sg/wp-json/menus/v1/menus/main-menu-english
 
-Using the above plugin for menu, normally the menu json array won't  give the slugname. So in the application, we can get the slugname from `url`.  eg: `$slug = basename('http://localhost/projectname/sg/en/about-us/');`
+Using the above plugin for menu, normally the menu json array won't  give the slugname. So in the application, we can get the slugname from `url`.  eg: `$slug = basename('http://localhost/iagt/sg/en/about-us/');`
 
 
-### Custom plugin for WP REST API V2 OPTIONS (wp_options) 
+### Custom plugin for WP REST API V2 OPTIONS (wp_options) (https://git.tusisobar.com/branded/iagt/issues/10)
 - Endpoint
     GET `/wp/v2/options/`  -  specified whitelisted options
 
@@ -113,6 +117,32 @@ Using the above plugin for menu, normally the menu json array won't  give the sl
     GET `/wp/v2/logo/` -  site logo
 
     GET `/wp/v2/favicon/` - site icon (favicon)
+
+### Contact Form 7
+
+- Endpoint
+ - POST `http://www.yourdomain.com/wp-json/contact-form-7/v1/contact-forms/26/feedback`
+ - POST `http://www.yourdomain.com/vn/wp-json/contact-form-7/v1/contact-forms/26/feedback`
+
+http://www.yourdomain.com → with your domain name
+http://www.yourdomain.com/vn/ - with domain name for multisite
+26 → This is contact form 7 id. for eg: [contact-form-7 id=”26" title=”Contact me”]. 
+You will see this, once you install contact form 7 in your wordpress backend.
+
+
+For Site  Global Search, its a default feature in WordPress, 
+
+### Site Global Search Results:
+
+* `/wp/v2/search`
+* eg: https://example.com/wp-json/wp/v2/search
+
+```
+Search post example, “/wp-json/wp/v2/posts?search=testing post”
+Search page example, “/wp-json/wp/v2/pages?search=home”
+Search custom post type example, “/wp-json/wp/v2/product?search=ipod”
+```
+- Install plugin `WP Extended Search` To Control WordPress default search to search in Post Meta, Categories, Tags or Custom Taxonomies via admin settings.
 
 
 ### WOOCOMMERCE REST API:
