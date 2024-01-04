@@ -35,16 +35,12 @@ Step-6: After your development, you should click the "Preview" tab on the top ri
 ![Step-6](https://user-images.githubusercontent.com/91186597/204705909-adf634ea-48af-4c76-ae2a-6efac78f217e.png)
 
 
-That's all, this is the basic way to develop banners. [Here](https://globalappsportal-my.sharepoint.com/personal/gabby_kow_dentsu_com/_layouts/15/stream.aspx?id=%2Fpersonal%2Fgabby%5Fkow%5Fdentsu%5Fcom%2FDocuments%2FRecordings%2FCampaign%20Banner%20Training%2D20220509%5F160231%2DMeeting%20Recording%2Emp4) is the full Banner training video. If any doubt watches this video. Thank You!
-
-[Sample_Banner_Nov2022.zip](https://github.com/Isobar-Singapore/rnd-email-marketing/files/10119173/Sample_Banner_Nov2022.zip) : Entire source code 
-
-[Sample_Banner_Nov2022.zip](https://github.com/Isobar-Singapore/rnd-email-marketing/files/10119188/Sample_Banner_Nov2022.zip) : Final package file
+That's all, this is the basic way to develop banners.
 
 
 ### DV 360
 - https://support.google.com/displayvideo/answer/7128959?hl=en&ref_topic=7084023
-<img width="370" alt="Screenshot 2023-06-08 at 10 15 32 AM" src="https://github.com/Isobar-Singapore/rnd-email-marketing/assets/67303528/39618d3e-ea57-4cb0-8932-2de24621301c">
+<img width="370" alt="dv360" src="https://github.com/habeebmaraikar/default/assets/21002442/3b500f9c-e59f-4210-878d-163279b9fc03">
 
 ### Create replay button using Taparea components
 - https://www.youtube.com/watch?v=ssIU3VMfmYk
