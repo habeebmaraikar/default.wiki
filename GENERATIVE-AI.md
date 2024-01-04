@@ -34,3 +34,20 @@ Application: [Synthesis AI](https://synthesis.ai/) simplifies the process of bui
 - https://developers.generativeai.google/
 - https://makersuite.google.com/
 - https://www.cloudskillsboost.google/course_templates/536   (Course)
+
+
+## Other Players in GenAI:
+
+### Writesonic:
+- https://docs.writesonic.com/reference/introduction
+- https://api.writesonic.com/
+
+### Shopia:
+- https://shopia.ai/
+- https://www.shopia.ai/documentation
+- https://app.shopia.ai/home (Dashboard) Login using gmail id.
+
+### Stable Diffusion:
+- http://108.61.200.118:7860/
+- http://108.61.200.118:7860/docs
+- http://108.61.200.118:7860/openapi.json
